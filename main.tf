@@ -44,6 +44,6 @@ resource "aws_security_group" "main_sg" {
   }
 
   tags = {
-    Name = "${var.project_name}-sg"
+    Name = "${var.project_nemet}-sg"
   }
 }
